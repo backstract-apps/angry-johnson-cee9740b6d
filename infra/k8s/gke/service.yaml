@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: angry-johnson-cee9740b6d-srv
+  namespace: apps-prod
+spec:
+  selector:
+    app: angry-johnson-cee9740b6d
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: NodePort
